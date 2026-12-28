@@ -110,7 +110,7 @@
   bai: Adrien.Florio.1
   plugin: sources.py
   file: sources.yaml
-  image: https://media.springernature.com/full/springer-static/cover-hires/journal/13130
+  image: images/publications/2601.02331.png
 - id: doi:10.1088/1475-7516/2026/06/087
   title: The art of simulating the early Universe. Part II. Non-canonical cases &amp;
     gravitational waves
@@ -976,7 +976,7 @@
   bai: Adrien.Florio.1
   plugin: sources.py
   file: sources.yaml
-  image: https://media.springernature.com/full/springer-static/cover-hires/journal/13130
+  image: images/publications/2103.15242.png
 - id: doi:10.1016/j.cpc.2022.108586
   title: '<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" altimg="si1.svg"><mml:mi
     mathvariant="script">C</mml:mi></mml:math>osmo<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"
@@ -1106,7 +1106,7 @@
   bai: Adrien.Florio.1
   plugin: sources.py
   file: sources.yaml
-  image: https://media.springernature.com/full/springer-static/cover-hires/journal/13130
+  image: images/publications/1904.11892.png
 - id: doi:10.1140/epjc/s10052-019-7564-z
   title: Open-boundary conditions in the deconfined phase
   authors:
